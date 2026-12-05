@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Абдували — Мой первый веб-сервер (NGINX)</title>
+  <style>
+    :root {
+      --bg-page: #f5f3ef;
+      --bg-surface: #ffffff;
+      --ink-primary: #18181b;
+      --ink-secondary: #52525b;
+      --accent-warm: #d97706;
+      --accent-soft: #fef3c7;
+      --border-subtle: #e4e4e7;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-page);
+      background-image: radial-gradient(#d4d4d8 1px, transparent 1px);
+      background-size: 24px 24px;
+      color: var(--ink-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .sheet {
+      width: 100%;
+      max-width: 760px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 20px;
+      padding: 44px 48px;
+      box-shadow: 0 20px 50px rgba(24, 24, 27, 0.07);
+    }
+
+    .header-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border-subtle);
+      font-family: "JetBrains Mono", "Fira Code", monospace;
+      font-size: 0.85rem;
+      color: var(--accent-warm);
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+      margin-bottom: 16px;
+    }
+
+    .intro {
+      color: var(--ink-secondary);
+      font-size: 1.05rem;
+      line-height: 1.65;
+      margin-bottom: 32px;
+    }
+
+    .intro strong {
+      color: var(--ink-primary);
+      font-weight: 600;
+    }
+
+    .section-label {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-secondary);
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+
+    .skills-grid {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .skills-grid li {
+      background: var(--bg-page);
+      border-radius: 12px;
+      padding: 18px 20px;
+      font-size: 0.96rem;
+      font-weight: 500;
+      color: var(--ink-primary);
+      line-height: 1.45;
+    }
+
+    .skills-grid li span {
+      display: block;
+      font-family: monospace;
+      font-size: 0.8rem;
+      color: var(--accent-warm);
+      margin-bottom: 6px;
+      font-weight: 700;
+    }
+
+    .motto {
+      background: var(--accent-soft);
+      border-radius: 12px;
+      padding: 18px 24px;
+      text-align: center;
+      font-weight: 600;
+      color: #92400e;
+      font-size: 1.02rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <div class="header-meta">
+      <span>abduvali@ha1zan:~</span>
+      <span>UBUNTU • SSH • NGINX</span>
+    </div>
+
+    <h1>Привет! Это мой первый веб-сервер</h1>
+    <p class="intro">
+      Меня зовут <strong>Абдували</strong>. Я учусь на специальности, связанной с разработкой
+      и администрированием, и шаг за шагом разбираюсь, как работают Linux, сетевые
+      подключения и веб-серверы на практике.
+    </p>
+
+    <div class="section-label">Интересы и навыки</div>
+    <ul class="skills-grid">
+      <li>
+        <span>01 / WEB & UI</span>
+        Веб-разработка (HTML, CSS, JS) и UI
+      </li>
+      <li>
+        <span>02 / LINUX</span>
+        Работа в Linux и bash-скрипты
+      </li>
+      <li>
+        <span>03 / DEVOPS</span>
+        SSH, NGINX и базовое администрирование
+      </li>
+    </ul>
+
+    <div class="motto">
+      «Делай чисто, проверяй каждый шаг и доводи до рабочего результата».
+    </div>
+  </main>
+</body>
+</html>
